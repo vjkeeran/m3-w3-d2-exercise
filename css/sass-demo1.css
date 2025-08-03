@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+}
+
+h2 {
+  color: blue;
+}
+
+header h2 {
+  color: lightblue;
+}
+
+.site-footer {
+  background-image: linear-gradient(lightblue, white);
+  padding: 20px 0;
+}
+
+/*# sourceMappingURL=sass-demo1.css.map */
